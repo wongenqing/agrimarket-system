@@ -1,0 +1,6 @@
+uploads/
+profile_image/
+product_images/
+bank_info/
+*.log
+.env
